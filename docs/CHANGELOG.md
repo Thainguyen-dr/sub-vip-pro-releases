@@ -1,0 +1,44 @@
+# SUB VIP PRO — Có gì mới
+
+## 1.5.0
+- Bảng chọn nguồn: thấy hình từng đoạn trên timeline, bấm hoặc quét chuột để chọn, chỉ đoạn được chọn mới nghe và dịch. Đoạn đang chọn trong DaVinci được tích sẵn.
+- Lấy timeline từ DaVinci ngay trong app, không cần vào menu Scripts.
+- Chuột phải vào một đoạn để chọn mọi đoạn của cùng một tệp.
+- Tự báo khi có bản mới; máy mới tự tải bộ nghe trong app.
+- Thêm điều khoản, quyền riêng tư và bản quyền đầy đủ.
+
+## 1.4.0
+- Kiểu chữ dành cho phim cưới: phông Lora thanh, cỡ nhỏ gọn, bóng nhẹ; lời gốc chữ nghiêng, dòng dịch chữ đứng.
+- Câu dài tự tách thành nhiều nhịp theo lời nói: mỗi lúc chỉ một dòng gốc và một dòng dịch.
+- Cỡ chữ tự hợp với khung ngang, vuông, dọc và 4K.
+- Video dài trên 10 phút: vừa nghe vừa dịch cho đỡ chờ.
+- Sửa lỗi mất chữ khi lời có dấu < hoặc &.
+
+## 1.3.0
+- Tự nhận người nói dùng tiếng gì, ghi tên tiếng ở từng câu; clip có nhiều thứ tiếng thì tự nghe riêng từng đoạn; chỗ không chắc thì báo.
+- Xuất nhiều thứ tiếng: chọn các tiếng cần giao, app lưu mỗi tiếng một tệp .srt.
+- Tự lưu cả chữ bạn đã sửa tay trước khi làm lại, nhận clip mới hoặc đóng app.
+
+## 1.2.1
+- Clip chỉnh nhanh, chậm: phụ đề co giãn đúng theo tốc độ clip.
+- Lấy lời theo tiếng thật sự nghe được: bỏ qua track đã tắt, dùng tiếng thu riêng nếu đã liên kết với hình.
+- Chạy đúng với timeline 23,976 và 29,97 hình/giây.
+- Báo tên clip không đọc được thay vì bỏ qua.
+
+## 1.2.0
+- Dịch 37 thứ tiếng, có luật riêng cho từng tiếng để sát nghĩa và đúng xưng hô.
+- Clip có nhiều thứ tiếng: nhận và nghe riêng từng đoạn.
+- Tiếng Trung, Nhật, Thái ngắt câu đúng, không còn dồn cả đoạn vào một dòng.
+- Chỉ dịch lại: đổi sang tiếng khác mà không cần nghe lại.
+- Tự nghe lại chỗ máy bịa lời, báo chỗ có thể nghe sót, tự lưu phụ đề.
+
+## 1.1.0
+- Chỉ làm phụ đề cho những clip đang chọn trên timeline.
+- Mặc định không ghi tên người nói; cần thì bật Ghi tên người nói.
+- Ghép phụ đề thẳng vào timeline (trên bản sao, giữ nguyên bản gốc).
+- Dịch sát nghĩa hơn: AI soát lại từng câu với lời gốc.
+- Bỏ dòng nhạc nền, sửa vài cụm hay nghe nhầm.
+
+## 1.0.0
+- Nghe chép lời, nhận người nói bằng giọng và hình, dịch song ngữ.
+- Gửi clip từ DaVinci và đưa phụ đề vào Media Pool.
