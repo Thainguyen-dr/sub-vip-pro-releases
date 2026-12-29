@@ -32,7 +32,7 @@ Như mọi trang web, các máy chủ trên nhận địa chỉ IP của bạn v
 
 ## 5. Quyền trên máy
 
-App đọc các video bạn đưa vào; macOS có thể hỏi quyền đọc ổ ngoài. App không dùng camera, micro hay danh bạ.
+App đọc các video bạn đưa vào; macOS có thể hỏi quyền đọc ổ ngoài. App xin quyền gửi thông báo để báo khi có bản mới; không cho phép vẫn dùng bình thường. App không dùng camera, micro hay danh bạ.
 
 ## 6. Quyền của bạn
 

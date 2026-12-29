@@ -1,5 +1,9 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.6.2
+- Thông báo khi có bản mới: hiện bảng hỏi kèm phần có gì mới, và thông báo của máy khi app đang ở phía sau. Bấm Cập nhật ngay là app tự tải, cài và mở lại.
+- Tự sửa thêm một lỗi nghe hay gặp: «thấu hiểm» thành «thấu hiểu».
+
 ## 1.6.1
 - Bỏ hẳn việc tạo timeline mới: app chỉ đặt phụ đề lên timeline đang dựng.
 - Báo bản mới sớm hơn khi app mở cả ngày.

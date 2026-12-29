@@ -36,6 +36,10 @@
 - Windows: bộ dịch AI tải ngay trong app. Máy có card màn hình thì dịch nhanh, máy không có card vẫn dịch được nhưng chậm hơn nhiều.
 - Mac: mặc định app dùng bộ dịch của Apple. Muốn dịch sát nghĩa hơn, cài Ollama (ollama.com) rồi chạy lệnh `ollama pull qwen3.5:9b` (tải vài GB). App tự nhận ra và bật ô **Dịch bằng AI**. Máy nên có từ 16 GB bộ nhớ.
 
-## 7. Nhớ soát lại
+## 7. Cập nhật app
+
+- Có bản mới thì app tự báo; bấm **Cập nhật ngay**, app tự cài rồi mở lại. Tự kiểm bằng tay: **Hướng dẫn · Có gì mới · Pháp lý** › **Tác giả** › **Kiểm tra bản mới**. Tắt việc tự kiểm tra cũng ở đó.
+
+## 8. Nhớ soát lại
 
 - Máy có thể nghe hoặc dịch sai, nhất là tên riêng và chỗ ồn. Hãy đọc lại trước khi giao phim.
