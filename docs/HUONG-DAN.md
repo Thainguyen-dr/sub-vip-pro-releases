@@ -22,7 +22,8 @@
 ## 4. Đưa phụ đề vào phim
 
 - **Đặt lên timeline đang dựng**: phụ đề nằm ngay trên timeline bạn đang mở, đúng từng khung, không tạo timeline mới. Đoạn vừa dịch đã có phụ đề thì app hỏi trước khi thay; phụ đề ở đoạn khác giữ nguyên, nên bạn dịch dần từng phần được. Mỗi lần đặt app lưu một bản dự phòng. Cần DaVinci Resolve **Studio**.
-- Phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
+- Ô **Kiểu chữ** chọn hiệu ứng: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu nằm trên track hình tên SUB VIP PRO; bấm vào câu, mở Inspector › Video › Title để đổi chữ, phông, cỡ, màu, vị trí, hiệu ứng, thời gian hiệu ứng. Kéo dài hay cắt ngắn câu trên timeline thì hiệu ứng tự khớp theo.
+- Chọn **Phụ đề thường** nếu cần bật tắt phụ đề, hoặc xuất phụ đề rời khi giao phim. Với kiểu này, phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
 - **Media Pool**: đưa vào rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.
 - **Lưu .srt**, nhập vào DaVinci hay phần mềm dựng khác rồi kéo xuống ĐẦU timeline: dùng được với mọi bản.
 - Đổi phông, cỡ chữ: trong DaVinci bấm một câu phụ đề, mở Inspector › Video › Track, chỉnh một lần là đổi cả timeline.

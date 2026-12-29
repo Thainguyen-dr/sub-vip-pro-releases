@@ -1,5 +1,10 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.7.0
+- Chữ có hiệu ứng chuyển động trên timeline: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu là một đoạn chữ riêng, bấm vào là đổi được chữ, phông, cỡ, màu, vị trí, hiệu ứng ngay trong Inspector.
+- Vẫn chọn được Phụ đề thường như trước; app tự thay kiểu cũ ở đoạn vừa dịch, không để hai kiểu chồng nhau.
+- Tự chọn phông hợp với từng thứ tiếng: Hàn, Nhật, Trung, Thái, Ả Rập, Hindi…
+
 ## 1.6.2
 - Thông báo khi có bản mới: hiện bảng hỏi kèm phần có gì mới, và thông báo của máy khi app đang ở phía sau. Bấm Cập nhật ngay là app tự tải, cài và mở lại.
 - Tự sửa thêm một lỗi nghe hay gặp: «thấu hiểm» thành «thấu hiểu».
