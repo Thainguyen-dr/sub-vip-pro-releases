@@ -1,5 +1,9 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.6.1
+- Bỏ hẳn việc tạo timeline mới: app chỉ đặt phụ đề lên timeline đang dựng.
+- Báo bản mới sớm hơn khi app mở cả ngày.
+
 ## 1.6.0
 - Đặt phụ đề thẳng lên timeline đang dựng, không tạo timeline mới. Phụ đề ở các đoạn khác giữ nguyên, kiểu chữ của track được giữ, có bản dự phòng mỗi lần đặt.
 

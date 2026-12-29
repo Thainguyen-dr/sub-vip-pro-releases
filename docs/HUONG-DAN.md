@@ -23,7 +23,6 @@
 
 - **Đặt lên timeline đang dựng**: phụ đề nằm ngay trên timeline bạn đang mở, đúng từng khung, không tạo timeline mới. Đoạn vừa dịch đã có phụ đề thì app hỏi trước khi thay; phụ đề ở đoạn khác giữ nguyên, nên bạn dịch dần từng phần được. Mỗi lần đặt app lưu một bản dự phòng. Cần DaVinci Resolve **Studio**.
 - Phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
-- **Tạo bản sao**: tạo timeline mới có sẵn phụ đề kiểu chữ Lora, bản gốc giữ nguyên. Phụ đề có sẵn trên bản gốc không được chép sang. Cũng cần bản Studio.
 - **Media Pool**: đưa vào rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.
 - **Lưu .srt**, nhập vào DaVinci hay phần mềm dựng khác rồi kéo xuống ĐẦU timeline: dùng được với mọi bản.
 - Đổi phông, cỡ chữ: trong DaVinci bấm một câu phụ đề, mở Inspector › Video › Track, chỉnh một lần là đổi cả timeline.
