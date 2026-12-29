@@ -2,7 +2,7 @@
 
 ## 1. Lấy video
 
-- Từ DaVinci: mở timeline, rồi trong app bấm **Lấy từ timeline DaVinci** (cần bản Studio). Hoặc trong DaVinci vào Workspace › Scripts › **SUB VIP PRO - Timeline**.
+- Từ DaVinci: mở timeline, rồi trong app bấm **Lấy từ timeline DaVinci** (cần bản Studio). Hoặc trong DaVinci vào Workspace › Scripts › **SUB VIP PRO (số phiên bản) - Timeline**.
 - Từ ổ cứng: kéo video vào cửa sổ app.
 - Lần đầu dùng, bấm **Tải bộ nghe** (574 MB). Trên Windows bấm thêm **Tải bộ dịch**: bản đầy đủ 5,7 GB cho máy từ 16 GB RAM, bản nhẹ 2,7 GB cho máy yếu hơn. Mỗi thứ chỉ tải một lần, đứt mạng thì bấm lại để tải tiếp.
 
@@ -22,7 +22,8 @@
 ## 4. Đưa phụ đề vào phim
 
 - **Đặt lên timeline đang dựng**: phụ đề nằm ngay trên timeline bạn đang mở, đúng từng khung, không tạo timeline mới. Đoạn vừa dịch đã có phụ đề thì app hỏi trước khi thay; phụ đề ở đoạn khác giữ nguyên, nên bạn dịch dần từng phần được. Mỗi lần đặt app lưu một bản dự phòng. Cần DaVinci Resolve **Studio**.
-- Ô **Kiểu chữ** chọn hiệu ứng: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu nằm trên track hình tên SUB VIP PRO; bấm vào câu, mở Inspector › Video › Title để đổi chữ, phông, cỡ, màu, vị trí, hiệu ứng, thời gian hiệu ứng. Kéo dài hay cắt ngắn câu trên timeline thì hiệu ứng tự khớp theo.
+- Khi đặt, **agent AI** hiện trên DaVinci: gõ từng câu, thả xuống timeline, soát lại. Đừng sửa timeline trong lúc đó (khoảng 10–25 giây). Bấm **Làm nhanh** để đặt nốt ngay, hoặc bỏ chọn **Xem AI thao tác** để không hiện agent.
+- Ô **Kiểu chữ** mặc định là Phụ đề thường. Muốn chữ chuyển động thì chọn hiệu ứng: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu nằm trên track hình tên SUB VIP PRO; bấm vào câu, mở Inspector › Video › Title để đổi chữ, phông, cỡ, màu, vị trí, hiệu ứng, thời gian hiệu ứng. Kéo dài hay cắt ngắn câu trên timeline thì hiệu ứng tự khớp theo.
 - Chọn **Phụ đề thường** nếu cần bật tắt phụ đề, hoặc xuất phụ đề rời khi giao phim. Với kiểu này, phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
 - **Media Pool**: đưa vào rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.
 - **Lưu .srt**, nhập vào DaVinci hay phần mềm dựng khác rồi kéo xuống ĐẦU timeline: dùng được với mọi bản.

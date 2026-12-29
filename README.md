@@ -7,6 +7,7 @@ App miễn phí cho Mac và Windows: nghe lời nói trong video, dịch và t�
 - **Chọn đúng nguồn cần dịch:** thấy hình từng đoạn trên timeline, quét chuột để chọn, chỉ đoạn được chọn mới nghe và dịch.
 - **Tự nhận thứ tiếng**, dịch 37 thứ tiếng; xuất mỗi tiếng một tệp .srt.
 - **Dễ đọc:** mỗi lúc một dòng gốc và một dòng dịch, đổi theo nhịp nói.
+- **Agent AI thao tác trên DaVinci:** gõ từng câu, thả xuống timeline, soát lại từng khung.
 - **Chữ có hiệu ứng chuyển động:** mờ dần, trượt lên, hiện từng chữ, nảy nhẹ; chỉnh từng câu ngay trong DaVinci.
 - **Đặt thẳng lên timeline đang dựng**, đúng từng khung hình, giữ phụ đề ở các đoạn khác.
 - **Riêng tư:** nghe và dịch ngay trên máy, không gửi video lên mạng.

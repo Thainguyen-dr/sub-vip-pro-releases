@@ -1,5 +1,11 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.8.0
+- Agent AI thao tác ngay trên DaVinci: có con trỏ riêng, gõ từng câu, cầm câu thả xuống timeline rồi soát lại từng khung. Chữ lên timeline thật theo từng bước, không phải phim minh hoạ.
+- Bấm **Làm nhanh** trên bảng của agent để đặt nốt ngay; bỏ chọn **Xem AI thao tác** nếu muốn đặt xong trong một lần như trước.
+- Phụ đề thường là kiểu chữ mặc định. Các kiểu có hiệu ứng vẫn còn trong ô Kiểu chữ.
+- Tên app, cửa sổ và lệnh trong menu DaVinci ghi kèm số phiên bản, nhìn là biết đang dùng bản nào.
+
 ## 1.7.0
 - Chữ có hiệu ứng chuyển động trên timeline: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu là một đoạn chữ riêng, bấm vào là đổi được chữ, phông, cỡ, màu, vị trí, hiệu ứng ngay trong Inspector.
 - Vẫn chọn được Phụ đề thường như trước; app tự thay kiểu cũ ở đoạn vừa dịch, không để hai kiểu chồng nhau.
