@@ -23,6 +23,8 @@
 
 - **Đặt lên timeline đang dựng**: phụ đề nằm ngay trên timeline bạn đang mở, đúng từng khung, không tạo timeline mới. Đoạn vừa dịch đã có phụ đề thì app hỏi trước khi thay; phụ đề ở đoạn khác giữ nguyên, nên bạn dịch dần từng phần được. Mỗi lần đặt app lưu một bản dự phòng. Cần DaVinci Resolve **Studio**.
 - Khi đặt, **agent AI** hiện trên DaVinci: gõ từng câu, thả xuống timeline, soát lại. Đừng sửa timeline trong lúc đó (khoảng 10–25 giây). Bấm **Làm nhanh** để đặt nốt ngay, hoặc bỏ chọn **Xem AI thao tác** để không hiện agent.
+- Sau khi đặt Phụ đề thường, app bật sẵn in chữ vào hình khi xuất (Deliver › Video › Subtitle Settings › Export Subtitle, Burn into video). Muốn xuất phụ đề thành tệp rời thì đổi lại ở đó.
+- Phim xuất ra mất lời nói dù timeline vẫn có tiếng: vào Fairlight › Mixer, xem dòng Track FX của track lời. **Dial Sep** (Dialogue Separator) sáng vàng thì bấm để tắt.
 - Ô **Kiểu chữ** mặc định là Phụ đề thường. Muốn chữ chuyển động thì chọn hiệu ứng: Mờ dần nhẹ, Trượt lên, Hiện từng chữ, Nảy nhẹ. Mỗi câu nằm trên track hình tên SUB VIP PRO; bấm vào câu, mở Inspector › Video › Title để đổi chữ, phông, cỡ, màu, vị trí, hiệu ứng, thời gian hiệu ứng. Kéo dài hay cắt ngắn câu trên timeline thì hiệu ứng tự khớp theo.
 - Chọn **Phụ đề thường** nếu cần bật tắt phụ đề, hoặc xuất phụ đề rời khi giao phim. Với kiểu này, phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
 - **Media Pool**: đưa vào rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.

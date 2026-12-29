@@ -1,5 +1,10 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.8.1
+- Sửa lỗi bấm Cập nhật ngay thì app đứng mãi ở «Đang tải bản…» (Mac).
+- Đặt Phụ đề thường xong, app bật sẵn «Export Subtitle › Burn into video» ở trang Deliver, để phim xuất ra không bị thiếu chữ.
+- Hàng nút dưới cùng trên Mac không còn đè chữ lên nhau.
+
 ## 1.8.0
 - Agent AI thao tác ngay trên DaVinci: có con trỏ riêng, gõ từng câu, cầm câu thả xuống timeline rồi soát lại từng khung. Chữ lên timeline thật theo từng bước, không phải phim minh hoạ.
 - Bấm **Làm nhanh** trên bảng của agent để đặt nốt ngay; bỏ chọn **Xem AI thao tác** nếu muốn đặt xong trong một lần như trước.
