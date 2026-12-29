@@ -7,7 +7,7 @@ App miễn phí cho Mac: nghe lời nói trong video, dịch và tạo **phụ �
 - **Chọn đúng nguồn cần dịch:** thấy hình từng đoạn trên timeline, quét chuột để chọn, chỉ đoạn được chọn mới nghe và dịch.
 - **Tự nhận thứ tiếng**, dịch 37 thứ tiếng; xuất mỗi tiếng một tệp .srt.
 - **Dễ đọc:** mỗi lúc một dòng gốc và một dòng dịch, đổi theo nhịp nói.
-- **Ghép vào timeline:** app tạo bản sao timeline có sẵn phụ đề đúng giờ, bản gốc giữ nguyên.
+- **Đặt thẳng lên timeline đang dựng**, đúng từng khung hình, giữ phụ đề ở các đoạn khác; hoặc tạo một bản sao timeline có sẵn phụ đề.
 - **Riêng tư:** nghe và dịch ngay trên máy, không gửi video lên mạng.
 
 ## Tải về

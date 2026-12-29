@@ -18,8 +18,9 @@ Bán lại, cho thuê, đổi tên, gỡ thông tin tác giả; sửa đổi hay
 
 - whisper.cpp và ggml (đi kèm app), giấy phép MIT, Copyright (c) The ggml authors.
 - Mô hình Whisper large-v3-turbo của OpenAI (tải khi dùng lần đầu), giấy phép MIT, Copyright (c) OpenAI.
-- Qwen của Alibaba Cloud (Apache 2.0) và Ollama (MIT): không đi kèm, chỉ dùng khi bạn tự cài.
-- Bộ dịch, nhận gương mặt và xử lý tiếng của Apple có sẵn trong macOS.
+- Qwen 3.5 của Alibaba Cloud, giấy phép Apache 2.0: trên Windows tải khi bạn bấm Tải bộ dịch (bản nén của Unsloth); trên Mac chỉ dùng khi bạn tự cài. Ollama (MIT): không đi kèm.
+- Riêng bản Windows đi kèm: llama.cpp (MIT, Copyright (c) The ggml authors); FFmpeg (LGPL 2.1 trở lên, chạy riêng như một chương trình ngoài, mã nguồn ở ffmpeg.org, bản dựng ở github.com/BtbN/FFmpeg-Builds); Qt và PySide6 (LGPL 3, thư viện rời thay được, mã nguồn ở code.qt.io); Python (PSF); NumPy (BSD); langdetect (Apache 2.0); certifi (MPL 2.0). Văn bản giấy phép nằm trong thư mục cài app.
+- Trên Mac: bộ dịch, nhận gương mặt và xử lý tiếng của Apple có sẵn trong macOS.
 - Phông Lora (giấy phép SIL OFL) không đi kèm; máy không có thì app dùng Georgia.
 
 ## Giấy phép MIT
@@ -32,4 +33,4 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Nhãn hiệu
 
-DaVinci Resolve là nhãn hiệu của Blackmagic Design; Mac, macOS của Apple. SUB VIP PRO là sản phẩm độc lập, không liên kết hay được bảo trợ bởi các công ty này.
+DaVinci Resolve là nhãn hiệu của Blackmagic Design; Mac, macOS của Apple; Windows của Microsoft. SUB VIP PRO là sản phẩm độc lập, không liên kết hay được bảo trợ bởi các công ty này.

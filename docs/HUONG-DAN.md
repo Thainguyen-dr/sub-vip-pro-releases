@@ -4,6 +4,7 @@
 
 - Từ DaVinci: mở timeline, rồi trong app bấm **Lấy từ timeline DaVinci** (cần bản Studio). Hoặc trong DaVinci vào Workspace › Scripts › **SUB VIP PRO - Timeline**.
 - Từ ổ cứng: kéo video vào cửa sổ app.
+- Lần đầu dùng, bấm **Tải bộ nghe** (574 MB). Trên Windows bấm thêm **Tải bộ dịch**: bản đầy đủ 5,7 GB cho máy từ 16 GB RAM, bản nhẹ 2,7 GB cho máy yếu hơn. Mỗi thứ chỉ tải một lần, đứt mạng thì bấm lại để tải tiếp.
 
 ## 2. Chọn nguồn cần dịch
 
@@ -16,22 +17,25 @@
 
 - Lời nói để **Tự nhận**, chọn tiếng ở ô **Dịch sang**, rồi bấm **Dịch … đoạn**.
 - Lời gốc và bản dịch đều sửa được ngay trong danh sách.
-- **Chỉ dịch lại**: đổi sang tiếng khác mà không phải nghe lại. **Xuất nhiều thứ tiếng**: mỗi tiếng một tệp .srt.
+- **Chỉ dịch lại**: đổi sang tiếng khác mà không phải nghe lại. **Nhiều thứ tiếng**: mỗi tiếng một tệp .srt.
 
 ## 4. Đưa phụ đề vào phim
 
-- **Ghép vào timeline**: app tạo một bản sao timeline có sẵn phụ đề đúng giờ, timeline gốc giữ nguyên. Phụ đề có sẵn trên bản gốc không được chép sang, nên hãy chọn đủ các đoạn cần dịch trong một lần. Cần DaVinci Resolve **Studio**.
-- **Đưa vào Media Pool** rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.
-- **Lưu tệp .srt**, nhập vào DaVinci hay phần mềm dựng khác rồi kéo xuống ĐẦU timeline: dùng được với mọi bản.
+- **Đặt lên timeline đang dựng**: phụ đề nằm ngay trên timeline bạn đang mở, đúng từng khung, không tạo timeline mới. Đoạn vừa dịch đã có phụ đề thì app hỏi trước khi thay; phụ đề ở đoạn khác giữ nguyên, nên bạn dịch dần từng phần được. Mỗi lần đặt app lưu một bản dự phòng. Cần DaVinci Resolve **Studio**.
+- Phông và cỡ chữ theo track phụ đề đang có trên timeline. Timeline chưa có phụ đề thì lần đầu dùng kiểu mặc định của DaVinci: chỉnh một lần, các lần sau tự giữ.
+- **Tạo bản sao**: tạo timeline mới có sẵn phụ đề kiểu chữ Lora, bản gốc giữ nguyên. Phụ đề có sẵn trên bản gốc không được chép sang. Cũng cần bản Studio.
+- **Media Pool**: đưa vào rồi tự kéo xuống ĐẦU timeline. Cũng cần bản Studio.
+- **Lưu .srt**, nhập vào DaVinci hay phần mềm dựng khác rồi kéo xuống ĐẦU timeline: dùng được với mọi bản.
 - Đổi phông, cỡ chữ: trong DaVinci bấm một câu phụ đề, mở Inspector › Video › Track, chỉnh một lần là đổi cả timeline.
 
 ## 5. Ghi tên người nói
 
-- Bật **Ghi tên người nói**, bấm **Làm lại**, rồi đặt tên ở cột trái. Con mắt xanh nghĩa là giọng khớp với gương mặt đang nói. Nếu app gộp hai người làm một, chọn đúng Số người nói rồi làm lại.
+- Bật **Ghi tên người nói**, bấm **Làm lại**, rồi đặt tên ở cột trái. Trên Mac, con mắt xanh nghĩa là giọng khớp với gương mặt đang nói; bản Windows chỉ dựa vào giọng. Nếu app gộp hai người làm một, chọn đúng Số người nói rồi làm lại.
 
 ## 6. Dịch hay hơn bằng AI trên máy
 
-- Mặc định app dùng bộ dịch của Apple. Muốn dịch sát nghĩa hơn, cài Ollama (ollama.com) rồi chạy lệnh `ollama pull qwen3.5:9b` (tải vài GB). App tự nhận ra và bật ô **Dịch bằng AI**. Máy nên có từ 16 GB bộ nhớ.
+- Windows: bộ dịch AI tải ngay trong app. Máy có card màn hình thì dịch nhanh, máy không có card vẫn dịch được nhưng chậm hơn nhiều.
+- Mac: mặc định app dùng bộ dịch của Apple. Muốn dịch sát nghĩa hơn, cài Ollama (ollama.com) rồi chạy lệnh `ollama pull qwen3.5:9b` (tải vài GB). App tự nhận ra và bật ô **Dịch bằng AI**. Máy nên có từ 16 GB bộ nhớ.
 
 ## 7. Nhớ soát lại
 

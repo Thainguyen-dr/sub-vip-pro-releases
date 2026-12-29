@@ -1,5 +1,8 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.6.0
+- Đặt phụ đề thẳng lên timeline đang dựng, không tạo timeline mới. Phụ đề ở các đoạn khác giữ nguyên, kiểu chữ của track được giữ, có bản dự phòng mỗi lần đặt.
+
 ## 1.5.0
 - Bảng chọn nguồn: thấy hình từng đoạn trên timeline, bấm hoặc quét chuột để chọn, chỉ đoạn được chọn mới nghe và dịch. Đoạn đang chọn trong DaVinci được tích sẵn.
 - Lấy timeline từ DaVinci ngay trong app, không cần vào menu Scripts.
