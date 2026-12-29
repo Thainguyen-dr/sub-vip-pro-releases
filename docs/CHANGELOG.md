@@ -15,6 +15,7 @@
 
 ## 1.6.0
 - Đặt phụ đề thẳng lên timeline đang dựng, không tạo timeline mới. Phụ đề ở các đoạn khác giữ nguyên, kiểu chữ của track được giữ, có bản dự phòng mỗi lần đặt.
+- Có bản cho Windows 10 và 11: cùng cách nghe, dịch, chọn nguồn như bản Mac; bộ dịch AI tải ngay trong app.
 
 ## 1.5.0
 - Bảng chọn nguồn: thấy hình từng đoạn trên timeline, bấm hoặc quét chuột để chọn, chỉ đoạn được chọn mới nghe và dịch. Đoạn đang chọn trong DaVinci được tích sẵn.
