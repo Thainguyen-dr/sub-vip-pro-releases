@@ -1,5 +1,9 @@
 # SUB VIP PRO — Có gì mới
 
+## 1.8.2
+
+- **Sửa lỗi:** timeline có compound clip hoặc timeline con thì app báo «Không đọc được phụ đề đang có trên timeline» và không đặt được chữ. Nay app nhận đúng timeline chính, giữ nguyên các câu cũ.
+
 ## 1.8.1
 - Sửa lỗi bấm Cập nhật ngay thì app đứng mãi ở «Đang tải bản…» (Mac).
 - Đặt Phụ đề thường xong, app bật sẵn «Export Subtitle › Burn into video» ở trang Deliver, để phim xuất ra không bị thiếu chữ.
